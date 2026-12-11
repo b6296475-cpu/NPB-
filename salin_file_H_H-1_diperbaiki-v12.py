@@ -857,8 +857,7 @@ if TK_OK:
                 text="1. Hanya T:\\16.Harian").pack(anchor="w")
             ttk.Radiobutton(
                 main, variable=self.scope_var, value="net_z",
-                text="2. Hanya Z:\\"
-                ).pack(anchor="w")
+                text="2. Hanya Z:\\").pack(anchor="w")
             ttk.Radiobutton(
                 main, variable=self.scope_var, value="all",
                 text="Semua drive komputer + lokasi jaringan (T:\\16.Harian "
@@ -972,7 +971,7 @@ if TK_OK:
             if scope == "net_t":
                 roots = [_resolve_target_path(r"T:\16. DATA HARIAN\2026")]
             elif scope == "net_z":
-                roots = [_resolve_target_path("Z:\\\")]
+                roots = [_resolve_target_path("Z:\\")]
             else:
                 roots = get_search_roots(network_only=network_only)
             if not roots:
